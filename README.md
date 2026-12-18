@@ -1,5 +1,11 @@
 # Bag of Holding
 
+Where do we meet if it rains? You’ve got two copies of the seed swap flyer, and they give different answers. Choose **See the source** to read the original line. Compare the change, then decide whether to approve the new room.
+
+The browser example includes both flyers. The full library lets you keep your own documents, see the exact passage behind an answer and check which revision a reviewer approved.
+
+[Open both flyers](https://ppeck.me/demo/seed-swap/) · [View the Python source](https://github.com/ppeck1/Bag-of-Holding/blob/main/seed_full_demo.py)
+
 Bag of Holding (BOH) is a local-first knowledge workbench for teams that need
 more than file search. It preserves source evidence, separates authority from
 relevance, routes risky material through review, and produces cited context for
